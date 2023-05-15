@@ -1,5 +1,4 @@
 ![Screenshot 2023-05-15 at 2 38 46 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/1cf563d2-66dd-4a01-ac0a-751986c8c797)
-![Screenshot 2023-05-15 at 2 40 37 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/c9cb2236-66fc-4acc-b859-a600e3b27f51)
 ![Screenshot 2023-05-15 at 2 40 37 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/e13cf309-a211-43c1-8ccb-c48446048885)
 ![Screenshot 2023-05-15 at 2 41 25 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/c4a59768-d3e9-4da8-b58a-11845faf4465)
 ![Screenshot 2023-05-15 at 2 41 35 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/1b44d559-1cc5-4a5f-99c8-c7c8d9feca09)
