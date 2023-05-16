@@ -1,1 +1,1 @@
-![Screenshot 2023-05-15 at 3 47 41 PM](https://github.com/bzhang50167/PintrestClone/assets/117539908/dacebcd2-c0d4-4cd8-8cab-7dd619668a4b)
+<img width="1042" alt="Screenshot 2023-05-15 at 6 30 04 PM" src="https://github.com/bzhang50167/PintrestClone/assets/117539908/1974e92d-17f6-4c43-ad10-92b9f8266c32">
