@@ -70,8 +70,9 @@
 
 * As a logged in user, I want to be able to delete my Post by clicking a Delete button associated with the Post anywhere that Post appears.
   * When I'm on the `/posts`, `/post/:id`, or `/users/:id/posts` pages:
-    * I can click "Delete" to permanently delete a Post I have created.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+    * I can click "Delete" button next to the Post
+      * Upon clicking 'DELETE' A modal would appear to confirm that i want to delete.
+         * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ## Comments
 
@@ -105,5 +106,6 @@
 
 * As a logged in user, I want to be able to delete my Comments by clicking a Delete button associated with the Comments.
   * When I'm on the `/post/:id` pages:
-    * I can click "Delete" to permanently delete a Comment I have created.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+    * I can click "Delete" button next to the comment
+      * Upon clicking 'DELETE' A modal would appear to confirm that i want to delete.
+         * So that when I realize I shouldn't have publicly said something, I can easily remove it.
